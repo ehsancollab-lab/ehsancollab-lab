@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/header-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/header-light.png">
   <img alt="Ehsan Masoomi — Design Engineer, 4+ years in product design, SaaS, fintech and Human–AI interaction" src="assets/header-light.png">
 </picture>
 
@@ -12,8 +12,8 @@ I'm Ehsan, a product designer with 4+ years of experience creating digital produ
 
 <a href="https://ehsandesigns.com/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/portfolio-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/portfolio-light.png">
   <img alt="Personal portfolio — bilingual website and UX case studies" src="assets/portfolio-light.png">
 </picture>
 </a>
@@ -22,8 +22,8 @@ My responsive bilingual portfolio brings together product work, interaction desi
 
 <a href="https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mohtavachi-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/mohtavachi-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/mohtavachi-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/mohtavachi-light.png">
   <img alt="MohtavaChi — Human–AI interaction case study" src="assets/mohtavachi-light.png">
 </picture>
 </a>
@@ -41,8 +41,8 @@ Designing an AI-assisted content workflow that keeps people in control: editable
 ## My toolkit
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/tools-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/tools-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/tools-light.png">
   <img alt="Tools I use: Figma, Cursor, Claude Code, Codex, Framer and web prototyping" src="assets/tools-light.png">
 </picture>
 
