@@ -1,4 +1,8 @@
-![Ehsan Masoomi — Design Engineer, 4+ years in product design, SaaS, fintech and Human–AI interaction](assets/header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.png">
+  <img alt="Ehsan Masoomi — Design Engineer, 4+ years in product design, SaaS, fintech and Human–AI interaction" src="assets/header-light.png">
+</picture>
 
 I'm Ehsan, a product designer with 4+ years of experience creating digital products. I design complex workflows and scalable design systems, and use AI-assisted prototyping to explore how products actually behave.
 
@@ -6,11 +10,23 @@ I'm Ehsan, a product designer with 4+ years of experience creating digital produ
 
 ## Selected work
 
-[![Personal portfolio — bilingual website and UX case studies](assets/portfolio.svg)](https://ehsandesigns.com/)
+<a href="https://ehsandesigns.com/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.png">
+  <img alt="Personal portfolio — bilingual website and UX case studies" src="assets/portfolio-light.png">
+</picture>
+</a>
 
 My responsive bilingual portfolio brings together product work, interaction design and UX case studies. [Explore live site ↗](https://ehsandesigns.com/) · [View repository ↗](https://github.com/ehsancollab-lab/personal-portfolio)
 
-[![MohtavaChi — Human–AI interaction case study](assets/mohtavachi.svg)](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar)
+<a href="https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mohtavachi-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mohtavachi-light.png">
+  <img alt="MohtavaChi — Human–AI interaction case study" src="assets/mohtavachi-light.png">
+</picture>
+</a>
 
 Designing an AI-assisted content workflow that keeps people in control: editable inputs, draft review and human approval. [Read the case study ↗](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar)
 
@@ -24,7 +40,11 @@ Designing an AI-assisted content workflow that keeps people in control: editable
 
 ## My toolkit
 
-![Tools I use: Figma, Cursor, Claude Code, Codex, Framer and web prototyping](assets/tools.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tools-light.png">
+  <img alt="Tools I use: Figma, Cursor, Claude Code, Codex, Framer and web prototyping" src="assets/tools-light.png">
+</picture>
 
 **Figma · Cursor · Claude Code · Codex · Framer · Web prototyping**
 
