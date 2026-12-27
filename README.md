@@ -6,11 +6,11 @@ I'm Ehsan, a product designer with 4+ years of experience creating digital produ
 
 ## Selected work
 
-[![Personal portfolio — bilingual website and UX case studies](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/portfolio-light.png#gh-light-mode-only)](https://ehsandesigns.com/)[![Personal portfolio — bilingual website and UX case studies](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/portfolio-dark.png#gh-dark-mode-only)](https://ehsandesigns.com/)
+[![Personal portfolio — bilingual website and UX case studies](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/portfolio-light.png#gh-light-mode-only)](https://ehsandesigns.com/#gh-light-mode-only)[![Personal portfolio — bilingual website and UX case studies](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/portfolio-dark.png#gh-dark-mode-only)](https://ehsandesigns.com/#gh-dark-mode-only)
 
 My responsive bilingual portfolio brings together product work, interaction design and UX case studies. [Explore live site ↗](https://ehsandesigns.com/) · [View repository ↗](https://github.com/ehsancollab-lab/personal-portfolio)
 
-[![MohtavaChi — Human–AI interaction case study](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/mohtavachi-light.png#gh-light-mode-only)](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar)[![MohtavaChi — Human–AI interaction case study](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/mohtavachi-dark.png#gh-dark-mode-only)](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar)
+[![MohtavaChi — Human–AI interaction case study](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/mohtavachi-light.png#gh-light-mode-only)](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar#gh-light-mode-only)[![MohtavaChi — Human–AI interaction case study](https://raw.githubusercontent.com/ehsancollab-lab/ehsancollab-lab/main/assets/mohtavachi-dark.png#gh-dark-mode-only)](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar#gh-dark-mode-only)
 
 Designing an AI-assisted content workflow that keeps people in control: editable inputs, draft review and human approval. [Read the case study ↗](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar)
 
