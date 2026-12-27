@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="128" viewBox="0 0 1000 128" role="img" aria-labelledby="title"><title id="title">Toolkit: Figma, Cursor, Claude Code, Codex, Framer and Web prototyping</title>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" text-anchor="middle">
+<rect x="0" y="0" width="320" height="56" rx="10" fill="#efd5ff"/><text x="160" y="35" fill="#402451">Figma</text><rect x="340" y="0" width="320" height="56" rx="10" fill="#dce4ff"/><text x="500" y="35" fill="#273667">Cursor</text><rect x="680" y="0" width="320" height="56" rx="10" fill="#ffd7c7"/><text x="840" y="35" fill="#6c3925">Claude Code</text>
+<rect x="0" y="72" width="320" height="56" rx="10" fill="#d7f0dd"/><text x="160" y="107" fill="#175139">Codex</text><rect x="340" y="72" width="320" height="56" rx="10" fill="#e8e4ff"/><text x="500" y="107" fill="#3f347b">Framer</text><rect x="680" y="72" width="320" height="56" rx="10" fill="#f6e8aa"/><text x="840" y="107" fill="#624e08">Web prototyping</text>
+</g></svg>

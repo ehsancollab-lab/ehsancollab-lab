@@ -1,26 +1,35 @@
-# Hi, I'm Ehsan Masoomi 👋
+![Ehsan Masoomi — Design Engineer, 4+ years in product design, SaaS, fintech and Human–AI interaction](assets/header.svg)
 
-**Product Designer | SaaS, Fintech & AI | Design Systems**
+I'm Ehsan, a product designer with 4+ years of experience creating digital products. I design complex workflows and scalable design systems, and use AI-assisted prototyping to explore how products actually behave.
 
-I have 4+ years of experience designing digital products, from complex dashboards and user flows to scalable component libraries and interactive prototypes. I bridge design and implementation through hands-on experimentation with AI-assisted prototyping.
-
-## What I focus on
-
-- **Product design & UX:** problem discovery, user journeys, interaction design, usability testing and clear design handoff.
-- **Fintech & SaaS:** data-rich interfaces, financial dashboards, onboarding and complex workflows.
-- **Design systems:** reusable components, semantic tokens, responsive patterns and accessibility.
-- **Human–AI interaction:** designing AI experiences that give people visibility and control.
-- **Interactive prototyping:** exploring real product behavior with Figma, web technologies and AI coding tools.
+[Portfolio ↗](https://ehsandesigns.com/) · [LinkedIn ↗](https://www.linkedin.com/in/ehsan-masoomi/) · [X ↗](https://x.com/ehsandesignss)
 
 ## Selected work
 
-| Project | What to explore |
-| --- | --- |
-| [Personal portfolio](https://github.com/ehsancollab-lab/personal-portfolio) | Responsive bilingual portfolio, UI interactions and case-study presentation. [Live site](https://ehsandesigns.com/) |
-| [MohtavaChi](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar) | Product design case study exploring AI-assisted content creation and human review. |
+[![Personal portfolio — bilingual website and UX case studies](assets/portfolio.svg)](https://ehsandesigns.com/)
+
+My responsive bilingual portfolio brings together product work, interaction design and UX case studies. [Explore live site ↗](https://ehsandesigns.com/) · [View repository ↗](https://github.com/ehsancollab-lab/personal-portfolio)
+
+[![MohtavaChi — Human–AI interaction case study](assets/mohtavachi.svg)](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar)
+
+Designing an AI-assisted content workflow that keeps people in control: editable inputs, draft review and human approval. [Read the case study ↗](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar)
+
+## What I design
+
+- **Product UX:** discovery, user journeys, interaction design and usability testing.
+- **SaaS & fintech:** complex dashboards, onboarding and financial workflows.
+- **Design systems:** components, semantic tokens, responsive patterns and accessibility.
+- **Human–AI interaction:** clear feedback, user control and meaningful AI assistance.
+- **Prototyping:** turning design ideas into testable, interactive experiences.
+
+## My toolkit
+
+![Tools I use: Figma, Cursor, Claude Code, Codex, Framer and web prototyping](assets/tools.svg)
+
+**Figma · Cursor · Claude Code · Codex · Framer · Web prototyping**
+
+I use design tools alongside AI-assisted development to validate interactions and communicate more clearly with engineering teams.
 
 ## Let's connect
 
-[Portfolio](https://ehsandesigns.com/) · [X / Twitter](https://x.com/ehsandesignss)
-
-I'm interested in thoughtful product design, meaningful collaboration and turning ideas into usable experiences.
+Open to product design and design engineering collaborations. [View my work](https://ehsandesigns.com/) or [connect on LinkedIn](https://www.linkedin.com/in/ehsan-masoomi/).

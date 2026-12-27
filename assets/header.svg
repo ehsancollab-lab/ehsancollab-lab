@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+<title id="title">Ehsan Masoomi — Design Engineer and Product Designer</title><desc id="desc">Original dark editorial banner with a colorful abstract component system.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#272b38" fill="none"/></pattern><linearGradient id="panel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1b2233"/><stop offset="1" stop-color="#101421"/></linearGradient></defs>
+<rect width="1000" height="340" rx="22" fill="#12151d"/>
+<rect x="613" y="0" width="387" height="340" rx="22" fill="url(#grid)" opacity=".8"/>
+<path d="M612 24v292" stroke="#343849" stroke-dasharray="4 7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<circle cx="45" cy="47" r="5" fill="#d5ef75"/><text x="60" y="52" font-size="15" font-weight="700" letter-spacing="2.6" fill="#d5ef75">EHSAN / DESIGNS</text>
+<text x="42" y="132" font-size="53" font-weight="700" letter-spacing="-2.5" fill="#f3f4f8">Ehsan Masoomi</text>
+<text x="44" y="177" font-size="27" font-weight="700" letter-spacing="-.5" fill="#b9afff">Design Engineer</text>
+<text x="44" y="211" font-size="24" fill="#e0e2e8">Product design, systems &amp; AI.</text>
+<rect x="44" y="259" width="169" height="40" rx="5" fill="#d5ef75"/><text x="58" y="284" font-size="15" font-weight="700" fill="#13171c">4+ YEARS DESIGN</text>
+<rect x="225" y="259" width="302" height="40" rx="5" stroke="#454b5c" fill="#1b202b"/><text x="240" y="284" font-size="15" font-weight="700" fill="#e1e4ef">SAAS · FINTECH · HUMAN–AI</text>
+<g transform="translate(666 50)">
+<rect x="32" y="14" width="250" height="232" rx="13" fill="#11151e" stroke="#543e8c" stroke-dasharray="5 6" transform="rotate(8 157 130)"/>
+<rect x="0" y="0" width="262" height="233" rx="13" fill="url(#panel)" stroke="#4b526a"/>
+<path d="M0 37H262" stroke="#43495c"/>
+<circle cx="15" cy="18" r="4" fill="#f3a18a"/><circle cx="28" cy="18" r="4" fill="#f5d477"/><circle cx="41" cy="18" r="4" fill="#d5ef75"/>
+<text x="247" y="22" text-anchor="end" font-family="monospace" font-size="11" fill="#b0b8d2">SYSTEM / 01</text>
+<rect x="14" y="51" width="83" height="51" rx="8" fill="#ad9aff"/><rect x="105" y="51" width="68" height="51" rx="8" fill="#d5ef75"/><rect x="181" y="51" width="67" height="51" rx="8" fill="#f6a58f"/>
+<rect x="14" y="112" width="234" height="67" rx="8" fill="#262b3c" stroke="#4b526a"/>
+<path d="M28 162L64 148L98 154L133 131L170 141L203 124L233 133" fill="none" stroke="#ad9aff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="133" cy="131" r="5" fill="#d5ef75"/>
+<rect x="14" y="190" width="146" height="28" rx="6" fill="#d5ef75"/><rect x="169" y="190" width="79" height="28" rx="6" fill="none" stroke="#676f85"/>
+<path d="M70 204h33M90 198l6 6-6 6" stroke="#141921" stroke-width="2" fill="none" stroke-linecap="round"/>
+</g>
+<path d="m904 237 25 42 5-18 17-5z" fill="#f5f4fa" stroke="#12151d" stroke-width="2"/>
+<rect x="907" y="282" width="57" height="23" rx="4" fill="#ad9aff"/><text x="935.5" y="298" text-anchor="middle" font-size="10" font-weight="bold" fill="#141921">DESIGN</text>
+</g></svg>
