@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Ehsan Masoomi 👋
 
-<!--
-**ehsancollab-lab/ehsancollab-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product Designer | SaaS, Fintech & AI | Design Systems**
 
-Here are some ideas to get you started:
+I have 4+ years of experience designing digital products, from complex dashboards and user flows to scalable component libraries and interactive prototypes. I bridge design and implementation through hands-on experimentation with AI-assisted prototyping.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I focus on
+
+- **Product design & UX:** problem discovery, user journeys, interaction design, usability testing and clear design handoff.
+- **Fintech & SaaS:** data-rich interfaces, financial dashboards, onboarding and complex workflows.
+- **Design systems:** reusable components, semantic tokens, responsive patterns and accessibility.
+- **Human–AI interaction:** designing AI experiences that give people visibility and control.
+- **Interactive prototyping:** exploring real product behavior with Figma, web technologies and AI coding tools.
+
+## Selected work
+
+| Project | What to explore |
+| --- | --- |
+| [Personal portfolio](https://github.com/ehsancollab-lab/personal-portfolio) | Responsive bilingual portfolio, UI interactions and case-study presentation. [Live site](https://ehsandesigns.com/) |
+| [MohtavaChi](https://ehsandesigns.com/case-study.html?id=mohtavachi-content-calendar) | Product design case study exploring AI-assisted content creation and human review. |
+
+## Let's connect
+
+[Portfolio](https://ehsandesigns.com/) · [X / Twitter](https://x.com/ehsandesignss)
+
+I'm interested in thoughtful product design, meaningful collaboration and turning ideas into usable experiences.
